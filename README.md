@@ -116,7 +116,7 @@ The data preparation and analysis process included:
 
 Global Delivery Operations Analysis – Power BI Dashboard
 
-`Dashboard.png`
+` Dashboard.png `
 
 ## 📁 Project Structure
 
