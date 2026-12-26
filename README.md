@@ -122,9 +122,9 @@ Global Delivery Operations Analysis – Power BI Dashboard
 
 ```text
 │
-│   └── Global Delivery Operations Analysis.pbix
+│── Global Delivery Operations Analysis.pbix
 
-│   └── Dashboard.png
+│── Dashboard.png
 │
 └── README.md
 ```
